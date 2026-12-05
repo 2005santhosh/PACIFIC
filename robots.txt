@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Block access to raw media not needed by crawlers
+Disallow: /background.mp4
+Disallow: /pacific_cinematic_bg.mp4
+Disallow: /pacific_space.mp4
+Disallow: /ocean.mp4
+Disallow: /earth-2768_256.gif
+Disallow: /earth-night-1918.gif
+
+Sitemap: https://pacificdev.in/sitemap.xml
